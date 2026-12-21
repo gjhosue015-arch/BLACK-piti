@@ -1,0 +1,12 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "blackclover:item/grimoire_4_leaf"
+  },
+  "display": {
+    "thirdperson_righthand": { "scale": [0.0001, 0.0001, 0.0001] },
+    "thirdperson_lefthand": { "scale": [0.0001, 0.0001, 0.0001] },
+    "firstperson_righthand": { "scale": [0.0001, 0.0001, 0.0001] },
+    "firstperson_lefthand": { "scale": [0.0001, 0.0001, 0.0001] }
+  }
+}

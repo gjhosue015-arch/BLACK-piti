@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "blackclover:block/clover_chest_2",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "blackclover:block/clover_chest_2",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "blackclover:block/clover_chest_2",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "blackclover:block/clover_chest_2",
+      "y": 270
+    }
+  }
+}
